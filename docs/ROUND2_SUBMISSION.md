@@ -67,7 +67,7 @@ BriefReady audits raw client messages through a stateless Next.js backend that p
 ## Asset Links (Update After Push & Vercel Deploy)
 
 - **Live Application URL:** `[REPLACE AFTER VERCEL DEPLOYMENT]`
-- **Public GitHub Repository URL:** `[REPLACE AFTER GITHUB PUSH]`
+- **Public GitHub Repository URL:** https://github.com/Vishal-Aski/brief-ready
 - **Project PDF Report Path in Repo:** `public/BriefReady_Round2_Project_Report.pdf`
 - **Live PDF URL (once deployed):** `[LIVE_URL]/BriefReady_Round2_Project_Report.pdf`
 
