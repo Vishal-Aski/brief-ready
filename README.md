@@ -239,9 +239,9 @@ Captured directly from the local running application via Playwright:
 
 ## 10. Live Deployment & Repository Links
 
-- **Live Deployment URL:** *Pending deployment (Vercel CLI/account not authenticated in local environment; application verified locally via `npm run build` and Playwright E2E).*
-- **GitHub Repository URL:** https://github.com/Vishal-Aski/brief-ready (`origin` configured; push pending interactive GitHub sign-in)
-- **Official Round 2 Report PDF:** `public/BriefReady_Round2_Project_Report.pdf` (served at `/BriefReady_Round2_Project_Report.pdf`).
+- **Live Deployment URL:** https://brief-ready-brown-beta.vercel.app
+- **GitHub Repository URL:** https://github.com/Vishal-Aski/brief-ready
+- **Official Round 2 Report PDF:** `public/BriefReady_Round2_Project_Report.pdf` (served live at https://brief-ready-brown-beta.vercel.app/BriefReady_Round2_Project_Report.pdf).
 
 ---
 

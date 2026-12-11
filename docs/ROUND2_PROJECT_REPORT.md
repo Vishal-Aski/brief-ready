@@ -117,6 +117,6 @@ All results below reflect actual commands executed during Round 2 development:
 
 ## 10. Deployment & Repository Status
 
-- **Live Project URL:** Pending Vercel deployment authorization (not deployed from local sandbox without Vercel credentials).
+- **Live Project URL:** https://brief-ready-brown-beta.vercel.app
 - **Source Repository URL:** https://github.com/Vishal-Aski/brief-ready
-- **Downloadable PDF Report:** `public/BriefReady_Round2_Project_Report.pdf`
+- **Downloadable PDF Report:** `public/BriefReady_Round2_Project_Report.pdf` (live at https://brief-ready-brown-beta.vercel.app/BriefReady_Round2_Project_Report.pdf)
